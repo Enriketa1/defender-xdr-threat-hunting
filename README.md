@@ -36,3 +36,7 @@ Two failed foreign sign-ins occurred later. I kept them in scope because of the 
 ## Scope note
 
 This is an offline exercise based on fictional Defender XDR-style records. Queries document how I would investigate the supplied evidence; they were not executed against a live Microsoft Defender tenant.
+
+## Analytical methodology
+
+The exercise separates observed process and network relationships from hypotheses about identity compromise. Correlation uses process lineage, timestamps and shared destinations. Confidence is based on the fictional records, not a live tenant validation. Additional evidence would include successful sign-in records, endpoint file analysis and verified user context.
